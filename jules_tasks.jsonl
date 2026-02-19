@@ -1,0 +1,300 @@
+{"id": "l3-001", "level": "l3", "file": "tasks/l3/l3-001/main.py", "jules_prompt": "main.py の関数 `get_average` にバグがある。ゼロ除算が発生するケースを修正し、空リストの場合は0.0を返すようにせよ。"}
+{"id": "l3-002", "level": "l3", "file": "tasks/l3/l3-002/calculator.py", "jules_prompt": "calculator.py の `divide` 関数はゼロ除算時にクラッシュする。適切な例外処理を追加し、ゼロ除算時は `ValueError` を送出するよう修正せよ。"}
+{"id": "l3-003", "level": "l3", "file": "tasks/l3/l3-003/search.py", "jules_prompt": "search.py の `binary_search` 関数にオフバイワンエラーがある。修正し、ターゲットが存在しない場合は-1を返すようにせよ。"}
+{"id": "l3-004", "level": "l3", "file": "tasks/l3/l3-004/string_utils.py", "jules_prompt": "string_utils.py の `reverse_words` 関数は None 入力時にクラッシュする。None や空文字列を適切に処理するよう修正せよ。"}
+{"id": "l3-005", "level": "l3", "file": "tasks/l3/l3-005/list_ops.py", "jules_prompt": "list_ops.py の `remove_duplicates` は順序を保持していない。挿入順を保ちつつ重複除去するよう修正せよ。"}
+{"id": "l3-006", "level": "l3", "file": "tasks/l3/l3-006/utils.js", "jules_prompt": "utils.js の `getFullName` 関数は firstName または lastName が null/undefined のときクラッシュする。オプショナルチェーンまたはデフォルト値で修正せよ。"}
+{"id": "l3-007", "level": "l3", "file": "tasks/l3/l3-007/array_utils.js", "jules_prompt": "array_utils.js の `last` 関数は空配列でクラッシュする。空配列のとき undefined を返すよう修正せよ。また `groupBy` 関数に型チェックを追加せよ。"}
+{"id": "l3-008", "level": "l3", "file": "tasks/l3/l3-008/async_utils.js", "jules_prompt": "async_utils.js の `fetchData` 関数は await が抜けている。正しく非同期処理を行うよう修正し、エラーハンドリングも追加せよ。"}
+{"id": "l3-009", "level": "l3", "file": "tasks/l3/l3-009/validator.js", "jules_prompt": "validator.js の `isValidEmail` は不正な正規表現で一部のメールを誤判定している。正しいメールバリデーション正規表現に修正し、テストケースをコメントで追加せよ。"}
+{"id": "l3-010", "level": "l3", "file": "tasks/l3/l3-010/math_utils.js", "jules_prompt": "math_utils.js の `isPrime` 関数の論理が誤っている（合成数をprimeと判定する）。正しい素数判定に修正せよ。"}
+{"id": "l3-011", "level": "l3", "file": "tasks/l3/l3-011/user_service.py", "jules_prompt": "user_service.py の `process_user` 関数が100行超の神関数になっている。バリデーション・計算・保存・通知の4つの責務に分割してリファクタリングせよ。"}
+{"id": "l3-012", "level": "l3", "file": "tasks/l3/l3-012/config.py", "jules_prompt": "config.py 全体に散らばるマジックナンバーを名前付き定数に置き換え、設定値を一箇所で管理できる構造にリファクタリングせよ。"}
+{"id": "l3-013", "level": "l3", "file": "tasks/l3/l3-013/data_processor.py", "jules_prompt": "data_processor.py はDRY違反が著しい。3つの `validate_*` 関数を汎用バリデーターに統合し、重複を除去せよ。"}
+{"id": "l3-014", "level": "l3", "file": "tasks/l3/l3-014/callbacks.js", "jules_prompt": "callbacks.js のコールバック地獄を async/await に書き換えてフラット化し、エラーハンドリングを統一せよ。"}
+{"id": "l3-015", "level": "l3", "file": "tasks/l3/l3-015/types.ts", "jules_prompt": "types.ts の関数群がすべて `any` 型を使っている。適切なジェネリクスとインターフェースを使って型安全にリファクタリングせよ。"}
+{"id": "l3-016", "level": "l3", "file": "tasks/l3/l3-016/test_calculator.py", "jules_prompt": "test_calculator.py のテストは正常系しかカバーしていない。ゼロ除算・型エラー・境界値のテストを追加してカバレッジを高めよ。"}
+{"id": "l3-017", "level": "l3", "file": "tasks/l3/l3-017/test_utils.js", "jules_prompt": "test_utils.js に `groupBy` と `debounce` のテストが不足している。jest を使って各関数のエッジケースを網羅するテストを追加せよ。"}
+{"id": "l3-018", "level": "l3", "file": "tasks/l3/l3-018/test_search.py", "jules_prompt": "test_search.py に binary_search の境界値テスト（空配列・1要素・先頭・末尾）とランダム入力テストを追加せよ。"}
+{"id": "l3-019", "level": "l3", "file": "tasks/l3/l3-019/test_validator.ts", "jules_prompt": "test_validator.ts に isValidEmail の境界値テスト（サブドメイン・特殊文字・日本語ドメイン）を追加せよ。"}
+{"id": "l3-020", "level": "l3", "file": "tasks/l3/l3-020/test_list_ops.py", "jules_prompt": "test_list_ops.py に `flatten` の深いネスト・混合型・空リストのテストと、`chunk` の端数処理テストを追加せよ。"}
+{"id": "l3-021", "level": "l3", "file": "tasks/l3/l3-021/cache.py", "jules_prompt": "cache.py の `LRUCache` はスレッドセーフでない。`threading.Lock` を使いスレッドセーフにせよ。"}
+{"id": "l3-022", "level": "l3", "file": "tasks/l3/l3-022/event_emitter.js", "jules_prompt": "event_emitter.js の `removeListener` が動作していない（リスナーが削除されない）バグを修正せよ。"}
+{"id": "l3-023", "level": "l3", "file": "tasks/l3/l3-023/pagination.py", "jules_prompt": "pagination.py の `paginate` 関数はページ番号0・負数・ページサイズ0でクラッシュする。入力バリデーションを追加して堅牢にせよ。"}
+{"id": "l3-024", "level": "l3", "file": "tasks/l3/l3-024/deep_clone.js", "jules_prompt": "deep_clone.js の `deepClone` は循環参照でスタックオーバーフローを起こす。循環参照を検出して適切に処理せよ。"}
+{"id": "l3-025", "level": "l3", "file": "tasks/l3/l3-025/file_reader.py", "jules_prompt": "file_reader.py の `read_csv` はファイルが存在しない場合や空ファイルの場合にクラッシュする。エラーハンドリングと空ファイル処理を追加せよ。"}
+{"id": "l3-026", "level": "l3", "file": "tasks/l3/l3-026/order.py", "jules_prompt": "order.py の `get_discount` は複雑な条件分岐が可読性を損なっている。ポリシーオブジェクトパターンでリファクタリングせよ。"}
+{"id": "l3-027", "level": "l3", "file": "tasks/l3/l3-027/form_validator.js", "jules_prompt": "form_validator.js の各フィールドバリデーション関数が重複している。共通の `createValidator` ファクトリー関数に統合せよ。"}
+{"id": "l3-028", "level": "l3", "file": "tasks/l3/l3-028/report.py", "jules_prompt": "report.py は1つのクラスがデータ取得・変換・フォーマット・出力をすべて担当している（God Class）。責務を分割してリファクタリングせよ。"}
+{"id": "l3-029", "level": "l3", "file": "tasks/l3/l3-029/api_client.ts", "jules_prompt": "api_client.ts の `ApiClient` クラスはエラーハンドリングが統一されておらず、各メソッドに重複コードがある。共通の `request` メソッドに統合せよ。"}
+{"id": "l3-030", "level": "l3", "file": "tasks/l3/l3-030/pipeline.py", "jules_prompt": "pipeline.py の `transform` 関数はネストが深く可読性が低い。パイプライン関数合成パターンでリファクタリングせよ。"}
+{"id": "l3-031", "level": "l3", "file": "tasks/l3/l3-031/tracker.ts", "jules_prompt": "tracker.ts のイベントトラッカーがメモリリークしている。WeakMapを活用してオブジェクト参照を適切に管理せよ（中級タスク31）。"}
+{"id": "l3-032", "level": "l3", "file": "tasks/l3/l3-032/manager.py", "jules_prompt": "manager.py の `ResourceManager` は `__enter__`/`__exit__` が未実装でコンテキストマネージャーとして使えない。実装を追加せよ（中級タスク32）。"}
+{"id": "l3-033", "level": "l3", "file": "tasks/l3/l3-033/processor.js", "jules_prompt": "processor.js の `batchProcess` は大量データで非同期処理が競合する。concurrencyを制限したバッチ処理に書き換えよ（中級タスク33）。"}
+{"id": "l3-034", "level": "l3", "file": "tasks/l3/l3-034/resolver.ts", "jules_prompt": "resolver.ts の依存解決ロジックに循環参照の検出がない。トポロジカルソートで循環を検出してエラーを投げるよう実装せよ（中級タスク34）。"}
+{"id": "l3-035", "level": "l3", "file": "tasks/l3/l3-035/helper.py", "jules_prompt": "helper.py のユーティリティ関数群にDocstringとtype hintが未記述。PEP 257準拠のDocstringとPEP 484準拠の型注釈を追加せよ（中級タスク35）。"}
+{"id": "l3-036", "level": "l3", "file": "tasks/l3/l3-036/helper.js", "jules_prompt": "helper.js のユーティリティ関数にJSDocコメントが不足。すべての関数にパラメータ・戻り値・例外の説明を追加せよ（中級タスク36）。"}
+{"id": "l3-037", "level": "l3", "file": "tasks/l3/l3-037/helper.ts", "jules_prompt": "helper.ts の型定義ファイルにTSDocコメントが不足。すべてのインターフェース・型・関数にドキュメントを追加せよ（中級タスク37）。"}
+{"id": "l3-038", "level": "l3", "file": "tasks/l3/l3-038/service.py", "jules_prompt": "service.py の `UserService` クラスに統合テストが不足。DBとメーラーをモックして createUser の全パスをテストせよ（中級タスク38）。"}
+{"id": "l3-039", "level": "l3", "file": "tasks/l3/l3-039/service.js", "jules_prompt": "service.js の `OrderService` にエッジケーステストが不足。在庫切れ・支払い失敗・タイムアウトのケースをテストせよ（中級タスク39）。"}
+{"id": "l3-040", "level": "l3", "file": "tasks/l3/l3-040/sorter.py", "jules_prompt": "sorter.py の `sort_records` 関数にバグがある。複数キーでのソートが正しく動作しないケースを修正し、ユニットテストを追加せよ（中級タスク40）。"}
+{"id": "l3-041", "level": "l3", "file": "tasks/l3/l3-041/formatter.js", "jules_prompt": "formatter.js の `formatDate` は無効な日付入力でクラッシュする。バリデーションとフォールバック処理を追加せよ（中級タスク41）。"}
+{"id": "l3-042", "level": "l3", "file": "tasks/l3/l3-042/converter.ts", "jules_prompt": "converter.ts の型変換関数が `any` 型を多用している。適切なジェネリクスと型ガードでリファクタリングせよ（中級タスク42）。"}
+{"id": "l3-043", "level": "l3", "file": "tasks/l3/l3-043/parser.py", "jules_prompt": "parser.py の `parse_config` はネストされたキーの処理に漏れがある。再帰的なマージ処理に修正し、テストを追加せよ（中級タスク43）。"}
+{"id": "l3-044", "level": "l3", "file": "tasks/l3/l3-044/builder.js", "jules_prompt": "builder.js のBuilderパターン実装でメソッドチェーンが `undefined` を返す場合がある。修正し、immutableなビルダーに改善せよ（中級タスク44）。"}
+{"id": "l3-045", "level": "l3", "file": "tasks/l3/l3-045/mapper.ts", "jules_prompt": "mapper.ts の `mapObject` 関数はネストされたオブジェクトを正しく変換しない。深いネストにも対応するよう修正せよ（中級タスク45）。"}
+{"id": "l3-046", "level": "l3", "file": "tasks/l3/l3-046/scanner.py", "jules_prompt": "scanner.py の `scan_directory` は隠しファイルとシンボリックリンクを誤処理する。適切に処理するよう修正せよ（中級タスク46）。"}
+{"id": "l3-047", "level": "l3", "file": "tasks/l3/l3-047/renderer.js", "jules_prompt": "renderer.js のテンプレートレンダラーはXSSに脆弱。全出力をエスケープし、テストを追加せよ（中級タスク47）。"}
+{"id": "l3-048", "level": "l3", "file": "tasks/l3/l3-048/encoder.ts", "jules_prompt": "encoder.ts の Base64エンコーダーはマルチバイト文字を正しく処理しない。Unicode対応に修正し、デコーダーとのラウンドトリップテストを追加せよ（中級タスク48）。"}
+{"id": "l3-049", "level": "l3", "file": "tasks/l3/l3-049/loader.py", "jules_prompt": "loader.py の `load_plugins` は同名プラグインで上書きが発生する。名前衝突を検出して警告し、名前空間で区別できるようにせよ（中級タスク49）。"}
+{"id": "l3-050", "level": "l3", "file": "tasks/l3/l3-050/handler.js", "jules_prompt": "handler.js の非同期エラーハンドラーがPromise拒否を捕捉していない。unhandledRejectionも含めて適切に処理せよ（中級タスク50）。"}
+{"id": "l3-051", "level": "l3", "file": "tasks/l3/l3-051/tracker.ts", "jules_prompt": "tracker.ts のイベントトラッカーがメモリリークしている。WeakMapを活用してオブジェクト参照を適切に管理せよ（中級タスク51）。"}
+{"id": "l3-052", "level": "l3", "file": "tasks/l3/l3-052/manager.py", "jules_prompt": "manager.py の `ResourceManager` は `__enter__`/`__exit__` が未実装でコンテキストマネージャーとして使えない。実装を追加せよ（中級タスク52）。"}
+{"id": "l3-053", "level": "l3", "file": "tasks/l3/l3-053/processor.js", "jules_prompt": "processor.js の `batchProcess` は大量データで非同期処理が競合する。concurrencyを制限したバッチ処理に書き換えよ（中級タスク53）。"}
+{"id": "l3-054", "level": "l3", "file": "tasks/l3/l3-054/resolver.ts", "jules_prompt": "resolver.ts の依存解決ロジックに循環参照の検出がない。トポロジカルソートで循環を検出してエラーを投げるよう実装せよ（中級タスク54）。"}
+{"id": "l3-055", "level": "l3", "file": "tasks/l3/l3-055/helper.py", "jules_prompt": "helper.py のユーティリティ関数群にDocstringとtype hintが未記述。PEP 257準拠のDocstringとPEP 484準拠の型注釈を追加せよ（中級タスク55）。"}
+{"id": "l3-056", "level": "l3", "file": "tasks/l3/l3-056/helper.js", "jules_prompt": "helper.js のユーティリティ関数にJSDocコメントが不足。すべての関数にパラメータ・戻り値・例外の説明を追加せよ（中級タスク56）。"}
+{"id": "l3-057", "level": "l3", "file": "tasks/l3/l3-057/helper.ts", "jules_prompt": "helper.ts の型定義ファイルにTSDocコメントが不足。すべてのインターフェース・型・関数にドキュメントを追加せよ（中級タスク57）。"}
+{"id": "l3-058", "level": "l3", "file": "tasks/l3/l3-058/service.py", "jules_prompt": "service.py の `UserService` クラスに統合テストが不足。DBとメーラーをモックして createUser の全パスをテストせよ（中級タスク58）。"}
+{"id": "l3-059", "level": "l3", "file": "tasks/l3/l3-059/service.js", "jules_prompt": "service.js の `OrderService` にエッジケーステストが不足。在庫切れ・支払い失敗・タイムアウトのケースをテストせよ（中級タスク59）。"}
+{"id": "l3-060", "level": "l3", "file": "tasks/l3/l3-060/sorter.py", "jules_prompt": "sorter.py の `sort_records` 関数にバグがある。複数キーでのソートが正しく動作しないケースを修正し、ユニットテストを追加せよ（中級タスク60）。"}
+{"id": "l3-061", "level": "l3", "file": "tasks/l3/l3-061/formatter.js", "jules_prompt": "formatter.js の `formatDate` は無効な日付入力でクラッシュする。バリデーションとフォールバック処理を追加せよ（中級タスク61）。"}
+{"id": "l3-062", "level": "l3", "file": "tasks/l3/l3-062/converter.ts", "jules_prompt": "converter.ts の型変換関数が `any` 型を多用している。適切なジェネリクスと型ガードでリファクタリングせよ（中級タスク62）。"}
+{"id": "l3-063", "level": "l3", "file": "tasks/l3/l3-063/parser.py", "jules_prompt": "parser.py の `parse_config` はネストされたキーの処理に漏れがある。再帰的なマージ処理に修正し、テストを追加せよ（中級タスク63）。"}
+{"id": "l3-064", "level": "l3", "file": "tasks/l3/l3-064/builder.js", "jules_prompt": "builder.js のBuilderパターン実装でメソッドチェーンが `undefined` を返す場合がある。修正し、immutableなビルダーに改善せよ（中級タスク64）。"}
+{"id": "l3-065", "level": "l3", "file": "tasks/l3/l3-065/mapper.ts", "jules_prompt": "mapper.ts の `mapObject` 関数はネストされたオブジェクトを正しく変換しない。深いネストにも対応するよう修正せよ（中級タスク65）。"}
+{"id": "l3-066", "level": "l3", "file": "tasks/l3/l3-066/scanner.py", "jules_prompt": "scanner.py の `scan_directory` は隠しファイルとシンボリックリンクを誤処理する。適切に処理するよう修正せよ（中級タスク66）。"}
+{"id": "l3-067", "level": "l3", "file": "tasks/l3/l3-067/renderer.js", "jules_prompt": "renderer.js のテンプレートレンダラーはXSSに脆弱。全出力をエスケープし、テストを追加せよ（中級タスク67）。"}
+{"id": "l3-068", "level": "l3", "file": "tasks/l3/l3-068/encoder.ts", "jules_prompt": "encoder.ts の Base64エンコーダーはマルチバイト文字を正しく処理しない。Unicode対応に修正し、デコーダーとのラウンドトリップテストを追加せよ（中級タスク68）。"}
+{"id": "l3-069", "level": "l3", "file": "tasks/l3/l3-069/loader.py", "jules_prompt": "loader.py の `load_plugins` は同名プラグインで上書きが発生する。名前衝突を検出して警告し、名前空間で区別できるようにせよ（中級タスク69）。"}
+{"id": "l3-070", "level": "l3", "file": "tasks/l3/l3-070/handler.js", "jules_prompt": "handler.js の非同期エラーハンドラーがPromise拒否を捕捉していない。unhandledRejectionも含めて適切に処理せよ（中級タスク70）。"}
+{"id": "l3-071", "level": "l3", "file": "tasks/l3/l3-071/tracker.ts", "jules_prompt": "tracker.ts のイベントトラッカーがメモリリークしている。WeakMapを活用してオブジェクト参照を適切に管理せよ（中級タスク71）。"}
+{"id": "l3-072", "level": "l3", "file": "tasks/l3/l3-072/manager.py", "jules_prompt": "manager.py の `ResourceManager` は `__enter__`/`__exit__` が未実装でコンテキストマネージャーとして使えない。実装を追加せよ（中級タスク72）。"}
+{"id": "l3-073", "level": "l3", "file": "tasks/l3/l3-073/processor.js", "jules_prompt": "processor.js の `batchProcess` は大量データで非同期処理が競合する。concurrencyを制限したバッチ処理に書き換えよ（中級タスク73）。"}
+{"id": "l3-074", "level": "l3", "file": "tasks/l3/l3-074/resolver.ts", "jules_prompt": "resolver.ts の依存解決ロジックに循環参照の検出がない。トポロジカルソートで循環を検出してエラーを投げるよう実装せよ（中級タスク74）。"}
+{"id": "l3-075", "level": "l3", "file": "tasks/l3/l3-075/helper.py", "jules_prompt": "helper.py のユーティリティ関数群にDocstringとtype hintが未記述。PEP 257準拠のDocstringとPEP 484準拠の型注釈を追加せよ（中級タスク75）。"}
+{"id": "l3-076", "level": "l3", "file": "tasks/l3/l3-076/helper.js", "jules_prompt": "helper.js のユーティリティ関数にJSDocコメントが不足。すべての関数にパラメータ・戻り値・例外の説明を追加せよ（中級タスク76）。"}
+{"id": "l3-077", "level": "l3", "file": "tasks/l3/l3-077/helper.ts", "jules_prompt": "helper.ts の型定義ファイルにTSDocコメントが不足。すべてのインターフェース・型・関数にドキュメントを追加せよ（中級タスク77）。"}
+{"id": "l3-078", "level": "l3", "file": "tasks/l3/l3-078/service.py", "jules_prompt": "service.py の `UserService` クラスに統合テストが不足。DBとメーラーをモックして createUser の全パスをテストせよ（中級タスク78）。"}
+{"id": "l3-079", "level": "l3", "file": "tasks/l3/l3-079/service.js", "jules_prompt": "service.js の `OrderService` にエッジケーステストが不足。在庫切れ・支払い失敗・タイムアウトのケースをテストせよ（中級タスク79）。"}
+{"id": "l3-080", "level": "l3", "file": "tasks/l3/l3-080/sorter.py", "jules_prompt": "sorter.py の `sort_records` 関数にバグがある。複数キーでのソートが正しく動作しないケースを修正し、ユニットテストを追加せよ（中級タスク80）。"}
+{"id": "l3-081", "level": "l3", "file": "tasks/l3/l3-081/formatter.js", "jules_prompt": "formatter.js の `formatDate` は無効な日付入力でクラッシュする。バリデーションとフォールバック処理を追加せよ（中級タスク81）。"}
+{"id": "l3-082", "level": "l3", "file": "tasks/l3/l3-082/converter.ts", "jules_prompt": "converter.ts の型変換関数が `any` 型を多用している。適切なジェネリクスと型ガードでリファクタリングせよ（中級タスク82）。"}
+{"id": "l3-083", "level": "l3", "file": "tasks/l3/l3-083/parser.py", "jules_prompt": "parser.py の `parse_config` はネストされたキーの処理に漏れがある。再帰的なマージ処理に修正し、テストを追加せよ（中級タスク83）。"}
+{"id": "l3-084", "level": "l3", "file": "tasks/l3/l3-084/builder.js", "jules_prompt": "builder.js のBuilderパターン実装でメソッドチェーンが `undefined` を返す場合がある。修正し、immutableなビルダーに改善せよ（中級タスク84）。"}
+{"id": "l3-085", "level": "l3", "file": "tasks/l3/l3-085/mapper.ts", "jules_prompt": "mapper.ts の `mapObject` 関数はネストされたオブジェクトを正しく変換しない。深いネストにも対応するよう修正せよ（中級タスク85）。"}
+{"id": "l3-086", "level": "l3", "file": "tasks/l3/l3-086/scanner.py", "jules_prompt": "scanner.py の `scan_directory` は隠しファイルとシンボリックリンクを誤処理する。適切に処理するよう修正せよ（中級タスク86）。"}
+{"id": "l3-087", "level": "l3", "file": "tasks/l3/l3-087/renderer.js", "jules_prompt": "renderer.js のテンプレートレンダラーはXSSに脆弱。全出力をエスケープし、テストを追加せよ（中級タスク87）。"}
+{"id": "l3-088", "level": "l3", "file": "tasks/l3/l3-088/encoder.ts", "jules_prompt": "encoder.ts の Base64エンコーダーはマルチバイト文字を正しく処理しない。Unicode対応に修正し、デコーダーとのラウンドトリップテストを追加せよ（中級タスク88）。"}
+{"id": "l3-089", "level": "l3", "file": "tasks/l3/l3-089/loader.py", "jules_prompt": "loader.py の `load_plugins` は同名プラグインで上書きが発生する。名前衝突を検出して警告し、名前空間で区別できるようにせよ（中級タスク89）。"}
+{"id": "l3-090", "level": "l3", "file": "tasks/l3/l3-090/handler.js", "jules_prompt": "handler.js の非同期エラーハンドラーがPromise拒否を捕捉していない。unhandledRejectionも含めて適切に処理せよ（中級タスク90）。"}
+{"id": "l3-091", "level": "l3", "file": "tasks/l3/l3-091/tracker.ts", "jules_prompt": "tracker.ts のイベントトラッカーがメモリリークしている。WeakMapを活用してオブジェクト参照を適切に管理せよ（中級タスク91）。"}
+{"id": "l3-092", "level": "l3", "file": "tasks/l3/l3-092/manager.py", "jules_prompt": "manager.py の `ResourceManager` は `__enter__`/`__exit__` が未実装でコンテキストマネージャーとして使えない。実装を追加せよ（中級タスク92）。"}
+{"id": "l3-093", "level": "l3", "file": "tasks/l3/l3-093/processor.js", "jules_prompt": "processor.js の `batchProcess` は大量データで非同期処理が競合する。concurrencyを制限したバッチ処理に書き換えよ（中級タスク93）。"}
+{"id": "l3-094", "level": "l3", "file": "tasks/l3/l3-094/resolver.ts", "jules_prompt": "resolver.ts の依存解決ロジックに循環参照の検出がない。トポロジカルソートで循環を検出してエラーを投げるよう実装せよ（中級タスク94）。"}
+{"id": "l3-095", "level": "l3", "file": "tasks/l3/l3-095/helper.py", "jules_prompt": "helper.py のユーティリティ関数群にDocstringとtype hintが未記述。PEP 257準拠のDocstringとPEP 484準拠の型注釈を追加せよ（中級タスク95）。"}
+{"id": "l3-096", "level": "l3", "file": "tasks/l3/l3-096/helper.js", "jules_prompt": "helper.js のユーティリティ関数にJSDocコメントが不足。すべての関数にパラメータ・戻り値・例外の説明を追加せよ（中級タスク96）。"}
+{"id": "l3-097", "level": "l3", "file": "tasks/l3/l3-097/helper.ts", "jules_prompt": "helper.ts の型定義ファイルにTSDocコメントが不足。すべてのインターフェース・型・関数にドキュメントを追加せよ（中級タスク97）。"}
+{"id": "l3-098", "level": "l3", "file": "tasks/l3/l3-098/service.py", "jules_prompt": "service.py の `UserService` クラスに統合テストが不足。DBとメーラーをモックして createUser の全パスをテストせよ（中級タスク98）。"}
+{"id": "l3-099", "level": "l3", "file": "tasks/l3/l3-099/service.js", "jules_prompt": "service.js の `OrderService` にエッジケーステストが不足。在庫切れ・支払い失敗・タイムアウトのケースをテストせよ（中級タスク99）。"}
+{"id": "l3-100", "level": "l3", "file": "tasks/l3/l3-100/sorter.py", "jules_prompt": "sorter.py の `sort_records` 関数にバグがある。複数キーでのソートが正しく動作しないケースを修正し、ユニットテストを追加せよ（中級タスク100）。"}
+{"id": "l4-001", "level": "l4", "file": "tasks/l4/l4-001/race.py", "jules_prompt": "race.py の `Counter` クラスは複数スレッドから同時アクセスすると競合状態が発生し、カウントが不正になる。スレッドセーフに修正せよ。"}
+{"id": "l4-002", "level": "l4", "file": "tasks/l4/l4-002/connection_pool.js", "jules_prompt": "connection_pool.js の `ConnectionPool` はコネクションリークが発生する。借り出したコネクションが例外時でも必ず返却される仕組みを実装せよ。"}
+{"id": "l4-003", "level": "l4", "file": "tasks/l4/l4-003/slow_query.py", "jules_prompt": "slow_query.py の `find_common_users` はO(n²)の計算量で大規模データに対して非常に遅い。集合演算を使いO(n)に最適化せよ。"}
+{"id": "l4-004", "level": "l4", "file": "tasks/l4/l4-004/memory_leak.js", "jules_prompt": "memory_leak.js の `DataManager` はイベントリスナーとタイマーを適切にクリーンアップしていない。`destroy` メソッドを実装してメモリリークを修正せよ。"}
+{"id": "l4-005", "level": "l4", "file": "tasks/l4/l4-005/sql_injection.py", "jules_prompt": "sql_injection.py の全クエリにSQLインジェクション脆弱性がある。プレースホルダーを使ったパラメータ化クエリに修正せよ。"}
+{"id": "l4-006", "level": "l4", "file": "tasks/l4/l4-006/xss.js", "jules_prompt": "xss.js の `renderTemplate` 関数はXSS脆弱性がある。全ての出力をHTMLエスケープし、Content Security Policyヘッダーも設定せよ。"}
+{"id": "l4-007", "level": "l4", "file": "tasks/l4/l4-007/n_plus_one.py", "jules_prompt": "n_plus_one.py の `get_posts_with_authors` はN+1クエリ問題を抱えている。1回のクエリで解決できるよう最適化せよ。"}
+{"id": "l4-008", "level": "l4", "file": "tasks/l4/l4-008/state_machine.ts", "jules_prompt": "state_machine.ts の `OrderStateMachine` は無効な状態遷移を許可してしまう。遷移ルールを厳密に定義して不正な遷移時にエラーを投げるよう修正せよ。"}
+{"id": "l4-009", "level": "l4", "file": "tasks/l4/l4-009/retry_decorator.py", "jules_prompt": "retry_decorator.py の `retry` デコレーターはすべての例外を無差別にリトライする。リトライ対象の例外クラスを指定できるようにし、指数バックオフも実装せよ。"}
+{"id": "l4-010", "level": "l4", "file": "tasks/l4/l4-010/rate_limiter.js", "jules_prompt": "rate_limiter.js の `RateLimiter` はメモリが無制限に増加する。期限切れのエントリを自動削除する仕組みと、Redisバックエンドへの切り替えインターフェースを追加せよ。"}
+{"id": "l4-011", "level": "l4", "file": "tasks/l4/l4-011/auth.py", "jules_prompt": "auth.py の JWT検証は `decode` のみでシグネチャを検証していない（auth bypass脆弱性）。`verify=True` で正しく検証し、有効期限チェックも追加せよ。"}
+{"id": "l4-012", "level": "l4", "file": "tasks/l4/l4-012/observer.ts", "jules_prompt": "observer.ts の `Observable` クラスを実装する。subscribe・unsubscribe・pipe（map/filter）・error handling を含む完全な実装にせよ。"}
+{"id": "l4-013", "level": "l4", "file": "tasks/l4/l4-013/dp_solver.py", "jules_prompt": "dp_solver.py の `knapsack` 関数は再帰のみで実装されメモ化がない。動的計画法（ボトムアップ）で書き直してO(n*W)の計算量にせよ。"}
+{"id": "l4-014", "level": "l4", "file": "tasks/l4/l4-014/middleware_chain.js", "jules_prompt": "middleware_chain.js の `compose` はエラー時に後続のミドルウェアを実行し続ける。エラーが発生したら即座に中断し、エラー専用ミドルウェアにフォールスルーする仕組みを実装せよ。"}
+{"id": "l4-015", "level": "l4", "file": "tasks/l4/l4-015/event_sourcing.py", "jules_prompt": "event_sourcing.py の `EventStore` はイベント再生時にスナップショットを考慮しない。一定件数ごとにスナップショットを作成して再生を高速化する仕組みを実装せよ。"}
+{"id": "l4-016", "level": "l4", "file": "tasks/l4/l4-016/bridge.js", "jules_prompt": "bridge.js のBridgeパターンでUIコンポーネントとデータソースを完全に分離し、テストを追加せよ（タスク16）。"}
+{"id": "l4-017", "level": "l4", "file": "tasks/l4/l4-017/composite.ts", "jules_prompt": "composite.ts のツリー構造に遅延評価・イテレーター・シリアライズ/デシリアライズを追加せよ（タスク17）。"}
+{"id": "l4-018", "level": "l4", "file": "tasks/l4/l4-018/iterator.py", "jules_prompt": "iterator.py の非同期イテレーターにバッファリング・変換・フィルタリングをチェーン可能にせよ（タスク18）。"}
+{"id": "l4-019", "level": "l4", "file": "tasks/l4/l4-019/visitor.js", "jules_prompt": "visitor.js のASTビジターパターンに型チェック・コード変換・最適化パスを追加せよ（タスク19）。"}
+{"id": "l4-020", "level": "l4", "file": "tasks/l4/l4-020/optimizer.py", "jules_prompt": "optimizer.py の `sort_by_multiple_keys` をTimsortを活用して安定ソートかつO(n log n)に最適化せよ（タスク20）。"}
+{"id": "l4-021", "level": "l4", "file": "tasks/l4/l4-021/scheduler.js", "jules_prompt": "scheduler.js の `TaskScheduler` にcron形式のスケジュール指定と依存関係解決を実装せよ（タスク21）。"}
+{"id": "l4-022", "level": "l4", "file": "tasks/l4/l4-022/transformer.ts", "jules_prompt": "transformer.ts の型変換パイプラインをジェネリクスで型安全に再実装し、実行時エラーをなくせ（タスク22）。"}
+{"id": "l4-023", "level": "l4", "file": "tasks/l4/l4-023/serializer.py", "jules_prompt": "serializer.py の循環参照・カスタム型・バイナリデータを扱える汎用シリアライザーを実装せよ（タスク23）。"}
+{"id": "l4-024", "level": "l4", "file": "tasks/l4/l4-024/router.js", "jules_prompt": "router.js の動的パラメータとネストルートに対応したURLルーターを実装し、パフォーマンステストを追加せよ（タスク24）。"}
+{"id": "l4-025", "level": "l4", "file": "tasks/l4/l4-025/mapper.ts", "jules_prompt": "mapper.ts のオブジェクトマッパーに遅延評価と変換エラーの詳細レポートを追加せよ（タスク25）。"}
+{"id": "l4-026", "level": "l4", "file": "tasks/l4/l4-026/queue.py", "jules_prompt": "queue.py の優先度付きキューをスレッドセーフにし、タイムアウト付きdequeueを実装せよ（タスク26）。"}
+{"id": "l4-027", "level": "l4", "file": "tasks/l4/l4-027/bus.js", "jules_prompt": "bus.js のイベントバスに非同期ハンドラーの並列/直列実行モードと購読フィルターを追加せよ（タスク27）。"}
+{"id": "l4-028", "level": "l4", "file": "tasks/l4/l4-028/registry.ts", "jules_prompt": "registry.ts の依存性注入コンテナにシングルトン/トランジェントのライフタイム管理と循環依存検出を追加せよ（タスク28）。"}
+{"id": "l4-029", "level": "l4", "file": "tasks/l4/l4-029/factory.py", "jules_prompt": "factory.py のAbstractFactoryパターンをプラグイン登録方式に拡張し、動的ローディングに対応せよ（タスク29）。"}
+{"id": "l4-030", "level": "l4", "file": "tasks/l4/l4-030/proxy.js", "jules_prompt": "proxy.js のProxyパターン実装にキャッシュ・アクセスログ・レート制限を透過的に追加せよ（タスク30）。"}
+{"id": "l4-031", "level": "l4", "file": "tasks/l4/l4-031/decorator.ts", "jules_prompt": "decorator.ts の関数デコレーターを合成可能にし、実行前後のフックと戻り値変換をサポートせよ（タスク31）。"}
+{"id": "l4-032", "level": "l4", "file": "tasks/l4/l4-032/strategy.py", "jules_prompt": "strategy.py のソート戦略パターンにベンチマーク計測機能と自動戦略選択ロジックを追加せよ（タスク32）。"}
+{"id": "l4-033", "level": "l4", "file": "tasks/l4/l4-033/command.js", "jules_prompt": "command.js のCommandパターンにUndo/Redoスタックと実行履歴永続化を実装せよ（タスク33）。"}
+{"id": "l4-034", "level": "l4", "file": "tasks/l4/l4-034/facade.ts", "jules_prompt": "facade.ts の複数APIを束ねるFacadeクラスに並列実行・部分失敗許容・タイムアウト設定を追加せよ（タスク34）。"}
+{"id": "l4-035", "level": "l4", "file": "tasks/l4/l4-035/adapter.py", "jules_prompt": "adapter.py の外部APIアダプターにリトライ・サーキットブレーカー・フォールバックを実装せよ（タスク35）。"}
+{"id": "l4-036", "level": "l4", "file": "tasks/l4/l4-036/bridge.js", "jules_prompt": "bridge.js のBridgeパターンでUIコンポーネントとデータソースを完全に分離し、テストを追加せよ（タスク36）。"}
+{"id": "l4-037", "level": "l4", "file": "tasks/l4/l4-037/composite.ts", "jules_prompt": "composite.ts のツリー構造に遅延評価・イテレーター・シリアライズ/デシリアライズを追加せよ（タスク37）。"}
+{"id": "l4-038", "level": "l4", "file": "tasks/l4/l4-038/iterator.py", "jules_prompt": "iterator.py の非同期イテレーターにバッファリング・変換・フィルタリングをチェーン可能にせよ（タスク38）。"}
+{"id": "l4-039", "level": "l4", "file": "tasks/l4/l4-039/visitor.js", "jules_prompt": "visitor.js のASTビジターパターンに型チェック・コード変換・最適化パスを追加せよ（タスク39）。"}
+{"id": "l4-040", "level": "l4", "file": "tasks/l4/l4-040/optimizer.py", "jules_prompt": "optimizer.py の `sort_by_multiple_keys` をTimsortを活用して安定ソートかつO(n log n)に最適化せよ（タスク40）。"}
+{"id": "l4-041", "level": "l4", "file": "tasks/l4/l4-041/scheduler.js", "jules_prompt": "scheduler.js の `TaskScheduler` にcron形式のスケジュール指定と依存関係解決を実装せよ（タスク41）。"}
+{"id": "l4-042", "level": "l4", "file": "tasks/l4/l4-042/transformer.ts", "jules_prompt": "transformer.ts の型変換パイプラインをジェネリクスで型安全に再実装し、実行時エラーをなくせ（タスク42）。"}
+{"id": "l4-043", "level": "l4", "file": "tasks/l4/l4-043/serializer.py", "jules_prompt": "serializer.py の循環参照・カスタム型・バイナリデータを扱える汎用シリアライザーを実装せよ（タスク43）。"}
+{"id": "l4-044", "level": "l4", "file": "tasks/l4/l4-044/router.js", "jules_prompt": "router.js の動的パラメータとネストルートに対応したURLルーターを実装し、パフォーマンステストを追加せよ（タスク44）。"}
+{"id": "l4-045", "level": "l4", "file": "tasks/l4/l4-045/mapper.ts", "jules_prompt": "mapper.ts のオブジェクトマッパーに遅延評価と変換エラーの詳細レポートを追加せよ（タスク45）。"}
+{"id": "l4-046", "level": "l4", "file": "tasks/l4/l4-046/queue.py", "jules_prompt": "queue.py の優先度付きキューをスレッドセーフにし、タイムアウト付きdequeueを実装せよ（タスク46）。"}
+{"id": "l4-047", "level": "l4", "file": "tasks/l4/l4-047/bus.js", "jules_prompt": "bus.js のイベントバスに非同期ハンドラーの並列/直列実行モードと購読フィルターを追加せよ（タスク47）。"}
+{"id": "l4-048", "level": "l4", "file": "tasks/l4/l4-048/registry.ts", "jules_prompt": "registry.ts の依存性注入コンテナにシングルトン/トランジェントのライフタイム管理と循環依存検出を追加せよ（タスク48）。"}
+{"id": "l4-049", "level": "l4", "file": "tasks/l4/l4-049/factory.py", "jules_prompt": "factory.py のAbstractFactoryパターンをプラグイン登録方式に拡張し、動的ローディングに対応せよ（タスク49）。"}
+{"id": "l4-050", "level": "l4", "file": "tasks/l4/l4-050/proxy.js", "jules_prompt": "proxy.js のProxyパターン実装にキャッシュ・アクセスログ・レート制限を透過的に追加せよ（タスク50）。"}
+{"id": "l4-051", "level": "l4", "file": "tasks/l4/l4-051/decorator.ts", "jules_prompt": "decorator.ts の関数デコレーターを合成可能にし、実行前後のフックと戻り値変換をサポートせよ（タスク51）。"}
+{"id": "l4-052", "level": "l4", "file": "tasks/l4/l4-052/strategy.py", "jules_prompt": "strategy.py のソート戦略パターンにベンチマーク計測機能と自動戦略選択ロジックを追加せよ（タスク52）。"}
+{"id": "l4-053", "level": "l4", "file": "tasks/l4/l4-053/command.js", "jules_prompt": "command.js のCommandパターンにUndo/Redoスタックと実行履歴永続化を実装せよ（タスク53）。"}
+{"id": "l4-054", "level": "l4", "file": "tasks/l4/l4-054/facade.ts", "jules_prompt": "facade.ts の複数APIを束ねるFacadeクラスに並列実行・部分失敗許容・タイムアウト設定を追加せよ（タスク54）。"}
+{"id": "l4-055", "level": "l4", "file": "tasks/l4/l4-055/adapter.py", "jules_prompt": "adapter.py の外部APIアダプターにリトライ・サーキットブレーカー・フォールバックを実装せよ（タスク55）。"}
+{"id": "l4-056", "level": "l4", "file": "tasks/l4/l4-056/bridge.js", "jules_prompt": "bridge.js のBridgeパターンでUIコンポーネントとデータソースを完全に分離し、テストを追加せよ（タスク56）。"}
+{"id": "l4-057", "level": "l4", "file": "tasks/l4/l4-057/composite.ts", "jules_prompt": "composite.ts のツリー構造に遅延評価・イテレーター・シリアライズ/デシリアライズを追加せよ（タスク57）。"}
+{"id": "l4-058", "level": "l4", "file": "tasks/l4/l4-058/iterator.py", "jules_prompt": "iterator.py の非同期イテレーターにバッファリング・変換・フィルタリングをチェーン可能にせよ（タスク58）。"}
+{"id": "l4-059", "level": "l4", "file": "tasks/l4/l4-059/visitor.js", "jules_prompt": "visitor.js のASTビジターパターンに型チェック・コード変換・最適化パスを追加せよ（タスク59）。"}
+{"id": "l4-060", "level": "l4", "file": "tasks/l4/l4-060/optimizer.py", "jules_prompt": "optimizer.py の `sort_by_multiple_keys` をTimsortを活用して安定ソートかつO(n log n)に最適化せよ（タスク60）。"}
+{"id": "l4-061", "level": "l4", "file": "tasks/l4/l4-061/scheduler.js", "jules_prompt": "scheduler.js の `TaskScheduler` にcron形式のスケジュール指定と依存関係解決を実装せよ（タスク61）。"}
+{"id": "l4-062", "level": "l4", "file": "tasks/l4/l4-062/transformer.ts", "jules_prompt": "transformer.ts の型変換パイプラインをジェネリクスで型安全に再実装し、実行時エラーをなくせ（タスク62）。"}
+{"id": "l4-063", "level": "l4", "file": "tasks/l4/l4-063/serializer.py", "jules_prompt": "serializer.py の循環参照・カスタム型・バイナリデータを扱える汎用シリアライザーを実装せよ（タスク63）。"}
+{"id": "l4-064", "level": "l4", "file": "tasks/l4/l4-064/router.js", "jules_prompt": "router.js の動的パラメータとネストルートに対応したURLルーターを実装し、パフォーマンステストを追加せよ（タスク64）。"}
+{"id": "l4-065", "level": "l4", "file": "tasks/l4/l4-065/mapper.ts", "jules_prompt": "mapper.ts のオブジェクトマッパーに遅延評価と変換エラーの詳細レポートを追加せよ（タスク65）。"}
+{"id": "l4-066", "level": "l4", "file": "tasks/l4/l4-066/queue.py", "jules_prompt": "queue.py の優先度付きキューをスレッドセーフにし、タイムアウト付きdequeueを実装せよ（タスク66）。"}
+{"id": "l4-067", "level": "l4", "file": "tasks/l4/l4-067/bus.js", "jules_prompt": "bus.js のイベントバスに非同期ハンドラーの並列/直列実行モードと購読フィルターを追加せよ（タスク67）。"}
+{"id": "l4-068", "level": "l4", "file": "tasks/l4/l4-068/registry.ts", "jules_prompt": "registry.ts の依存性注入コンテナにシングルトン/トランジェントのライフタイム管理と循環依存検出を追加せよ（タスク68）。"}
+{"id": "l4-069", "level": "l4", "file": "tasks/l4/l4-069/factory.py", "jules_prompt": "factory.py のAbstractFactoryパターンをプラグイン登録方式に拡張し、動的ローディングに対応せよ（タスク69）。"}
+{"id": "l4-070", "level": "l4", "file": "tasks/l4/l4-070/proxy.js", "jules_prompt": "proxy.js のProxyパターン実装にキャッシュ・アクセスログ・レート制限を透過的に追加せよ（タスク70）。"}
+{"id": "l4-071", "level": "l4", "file": "tasks/l4/l4-071/decorator.ts", "jules_prompt": "decorator.ts の関数デコレーターを合成可能にし、実行前後のフックと戻り値変換をサポートせよ（タスク71）。"}
+{"id": "l4-072", "level": "l4", "file": "tasks/l4/l4-072/strategy.py", "jules_prompt": "strategy.py のソート戦略パターンにベンチマーク計測機能と自動戦略選択ロジックを追加せよ（タスク72）。"}
+{"id": "l4-073", "level": "l4", "file": "tasks/l4/l4-073/command.js", "jules_prompt": "command.js のCommandパターンにUndo/Redoスタックと実行履歴永続化を実装せよ（タスク73）。"}
+{"id": "l4-074", "level": "l4", "file": "tasks/l4/l4-074/facade.ts", "jules_prompt": "facade.ts の複数APIを束ねるFacadeクラスに並列実行・部分失敗許容・タイムアウト設定を追加せよ（タスク74）。"}
+{"id": "l4-075", "level": "l4", "file": "tasks/l4/l4-075/adapter.py", "jules_prompt": "adapter.py の外部APIアダプターにリトライ・サーキットブレーカー・フォールバックを実装せよ（タスク75）。"}
+{"id": "l4-076", "level": "l4", "file": "tasks/l4/l4-076/bridge.js", "jules_prompt": "bridge.js のBridgeパターンでUIコンポーネントとデータソースを完全に分離し、テストを追加せよ（タスク76）。"}
+{"id": "l4-077", "level": "l4", "file": "tasks/l4/l4-077/composite.ts", "jules_prompt": "composite.ts のツリー構造に遅延評価・イテレーター・シリアライズ/デシリアライズを追加せよ（タスク77）。"}
+{"id": "l4-078", "level": "l4", "file": "tasks/l4/l4-078/iterator.py", "jules_prompt": "iterator.py の非同期イテレーターにバッファリング・変換・フィルタリングをチェーン可能にせよ（タスク78）。"}
+{"id": "l4-079", "level": "l4", "file": "tasks/l4/l4-079/visitor.js", "jules_prompt": "visitor.js のASTビジターパターンに型チェック・コード変換・最適化パスを追加せよ（タスク79）。"}
+{"id": "l4-080", "level": "l4", "file": "tasks/l4/l4-080/optimizer.py", "jules_prompt": "optimizer.py の `sort_by_multiple_keys` をTimsortを活用して安定ソートかつO(n log n)に最適化せよ（タスク80）。"}
+{"id": "l4-081", "level": "l4", "file": "tasks/l4/l4-081/scheduler.js", "jules_prompt": "scheduler.js の `TaskScheduler` にcron形式のスケジュール指定と依存関係解決を実装せよ（タスク81）。"}
+{"id": "l4-082", "level": "l4", "file": "tasks/l4/l4-082/transformer.ts", "jules_prompt": "transformer.ts の型変換パイプラインをジェネリクスで型安全に再実装し、実行時エラーをなくせ（タスク82）。"}
+{"id": "l4-083", "level": "l4", "file": "tasks/l4/l4-083/serializer.py", "jules_prompt": "serializer.py の循環参照・カスタム型・バイナリデータを扱える汎用シリアライザーを実装せよ（タスク83）。"}
+{"id": "l4-084", "level": "l4", "file": "tasks/l4/l4-084/router.js", "jules_prompt": "router.js の動的パラメータとネストルートに対応したURLルーターを実装し、パフォーマンステストを追加せよ（タスク84）。"}
+{"id": "l4-085", "level": "l4", "file": "tasks/l4/l4-085/mapper.ts", "jules_prompt": "mapper.ts のオブジェクトマッパーに遅延評価と変換エラーの詳細レポートを追加せよ（タスク85）。"}
+{"id": "l4-086", "level": "l4", "file": "tasks/l4/l4-086/queue.py", "jules_prompt": "queue.py の優先度付きキューをスレッドセーフにし、タイムアウト付きdequeueを実装せよ（タスク86）。"}
+{"id": "l4-087", "level": "l4", "file": "tasks/l4/l4-087/bus.js", "jules_prompt": "bus.js のイベントバスに非同期ハンドラーの並列/直列実行モードと購読フィルターを追加せよ（タスク87）。"}
+{"id": "l4-088", "level": "l4", "file": "tasks/l4/l4-088/registry.ts", "jules_prompt": "registry.ts の依存性注入コンテナにシングルトン/トランジェントのライフタイム管理と循環依存検出を追加せよ（タスク88）。"}
+{"id": "l4-089", "level": "l4", "file": "tasks/l4/l4-089/factory.py", "jules_prompt": "factory.py のAbstractFactoryパターンをプラグイン登録方式に拡張し、動的ローディングに対応せよ（タスク89）。"}
+{"id": "l4-090", "level": "l4", "file": "tasks/l4/l4-090/proxy.js", "jules_prompt": "proxy.js のProxyパターン実装にキャッシュ・アクセスログ・レート制限を透過的に追加せよ（タスク90）。"}
+{"id": "l4-091", "level": "l4", "file": "tasks/l4/l4-091/decorator.ts", "jules_prompt": "decorator.ts の関数デコレーターを合成可能にし、実行前後のフックと戻り値変換をサポートせよ（タスク91）。"}
+{"id": "l4-092", "level": "l4", "file": "tasks/l4/l4-092/strategy.py", "jules_prompt": "strategy.py のソート戦略パターンにベンチマーク計測機能と自動戦略選択ロジックを追加せよ（タスク92）。"}
+{"id": "l4-093", "level": "l4", "file": "tasks/l4/l4-093/command.js", "jules_prompt": "command.js のCommandパターンにUndo/Redoスタックと実行履歴永続化を実装せよ（タスク93）。"}
+{"id": "l4-094", "level": "l4", "file": "tasks/l4/l4-094/facade.ts", "jules_prompt": "facade.ts の複数APIを束ねるFacadeクラスに並列実行・部分失敗許容・タイムアウト設定を追加せよ（タスク94）。"}
+{"id": "l4-095", "level": "l4", "file": "tasks/l4/l4-095/adapter.py", "jules_prompt": "adapter.py の外部APIアダプターにリトライ・サーキットブレーカー・フォールバックを実装せよ（タスク95）。"}
+{"id": "l4-096", "level": "l4", "file": "tasks/l4/l4-096/bridge.js", "jules_prompt": "bridge.js のBridgeパターンでUIコンポーネントとデータソースを完全に分離し、テストを追加せよ（タスク96）。"}
+{"id": "l4-097", "level": "l4", "file": "tasks/l4/l4-097/composite.ts", "jules_prompt": "composite.ts のツリー構造に遅延評価・イテレーター・シリアライズ/デシリアライズを追加せよ（タスク97）。"}
+{"id": "l4-098", "level": "l4", "file": "tasks/l4/l4-098/iterator.py", "jules_prompt": "iterator.py の非同期イテレーターにバッファリング・変換・フィルタリングをチェーン可能にせよ（タスク98）。"}
+{"id": "l4-099", "level": "l4", "file": "tasks/l4/l4-099/visitor.js", "jules_prompt": "visitor.js のASTビジターパターンに型チェック・コード変換・最適化パスを追加せよ（タスク99）。"}
+{"id": "l4-100", "level": "l4", "file": "tasks/l4/l4-100/optimizer.py", "jules_prompt": "optimizer.py の `sort_by_multiple_keys` をTimsortを活用して安定ソートかつO(n log n)に最適化せよ（タスク100）。"}
+{"id": "l5-001", "level": "l5", "file": "tasks/l5/l5-001/lock_free_queue.py", "jules_prompt": "lock_free_queue.py の `LockFreeQueue` をABA問題を考慮したcompare-and-swapベースの実装に修正し、負荷テストを追加せよ。"}
+{"id": "l5-002", "level": "l5", "file": "tasks/l5/l5-002/vm_engine.js", "jules_prompt": "vm_engine.js の `MiniVM` を拡張してスタックベースのバイトコードインタープリターを実装せよ。PUSH/POP/ADD/MUL/CALL/RETURN/JMP命令を実装すること。"}
+{"id": "l5-003", "level": "l5", "file": "tasks/l5/l5-003/consistent_hashing.py", "jules_prompt": "consistent_hashing.py の `ConsistentHashRing` を仮想ノード対応・ノード追加削除時の最小データ移動・レプリカ配置を実装した完全版にせよ。"}
+{"id": "l5-004", "level": "l5", "file": "tasks/l5/l5-004/type_system.ts", "jules_prompt": "type_system.ts にTypeScriptの型レベルプログラミングで `DeepReadonly`, `DeepPartial`, `FlattenUnion`, `UnwrapPromise` のユーティリティ型を実装し、テストを追加せよ。"}
+{"id": "l5-005", "level": "l5", "file": "tasks/l5/l5-005/raft_consensus.py", "jules_prompt": "raft_consensus.py の `RaftNode` にリーダー選出・ログ複製・コミット・スナップショットの基本的なRaftコンセンサスアルゴリズムを実装せよ。"}
+{"id": "l5-006", "level": "l5", "file": "tasks/l5/l5-006/skiplist.py", "jules_prompt": "l5-006: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-007", "level": "l5", "file": "tasks/l5/l5-007/crdt.js", "jules_prompt": "l5-007: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-008", "level": "l5", "file": "tasks/l5/l5-008/effect_system.ts", "jules_prompt": "l5-008: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-009", "level": "l5", "file": "tasks/l5/l5-009/trie_compressed.py", "jules_prompt": "l5-009: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-010", "level": "l5", "file": "tasks/l5/l5-010/reactive_stream.js", "jules_prompt": "l5-010: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-011", "level": "l5", "file": "tasks/l5/l5-011/phantom_types.ts", "jules_prompt": "l5-011: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-012", "level": "l5", "file": "tasks/l5/l5-012/b_plus_tree.py", "jules_prompt": "l5-012: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-013", "level": "l5", "file": "tasks/l5/l5-013/saga_pattern.js", "jules_prompt": "l5-013: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-014", "level": "l5", "file": "tasks/l5/l5-014/higher_kinded.ts", "jules_prompt": "l5-014: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-015", "level": "l5", "file": "tasks/l5/l5-015/segment_tree.py", "jules_prompt": "l5-015: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-016", "level": "l5", "file": "tasks/l5/l5-016/transactional_memory.js", "jules_prompt": "l5-016: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-017", "level": "l5", "file": "tasks/l5/l5-017/row_polymorphism.ts", "jules_prompt": "l5-017: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-018", "level": "l5", "file": "tasks/l5/l5-018/persistent_ds.py", "jules_prompt": "l5-018: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-019", "level": "l5", "file": "tasks/l5/l5-019/continuations.js", "jules_prompt": "l5-019: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-020", "level": "l5", "file": "tasks/l5/l5-020/session_types.ts", "jules_prompt": "l5-020: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-021", "level": "l5", "file": "tasks/l5/l5-021/suffix_array.py", "jules_prompt": "l5-021: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-022", "level": "l5", "file": "tasks/l5/l5-022/monad_transformer.js", "jules_prompt": "l5-022: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-023", "level": "l5", "file": "tasks/l5/l5-023/refinement_types.ts", "jules_prompt": "l5-023: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-024", "level": "l5", "file": "tasks/l5/l5-024/van_emde_boas.py", "jules_prompt": "l5-024: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-025", "level": "l5", "file": "tasks/l5/l5-025/free_monad.js", "jules_prompt": "l5-025: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-026", "level": "l5", "file": "tasks/l5/l5-026/optics.ts", "jules_prompt": "l5-026: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-027", "level": "l5", "file": "tasks/l5/l5-027/fibonacci_heap.py", "jules_prompt": "l5-027: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-028", "level": "l5", "file": "tasks/l5/l5-028/trampoline.js", "jules_prompt": "l5-028: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-029", "level": "l5", "file": "tasks/l5/l5-029/tagless_final.ts", "jules_prompt": "l5-029: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-030", "level": "l5", "file": "tasks/l5/l5-030/treap.py", "jules_prompt": "l5-030: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-031", "level": "l5", "file": "tasks/l5/l5-031/lens_compose.js", "jules_prompt": "l5-031: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-032", "level": "l5", "file": "tasks/l5/l5-032/existential_types.ts", "jules_prompt": "l5-032: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-033", "level": "l5", "file": "tasks/l5/l5-033/wavelet_tree.py", "jules_prompt": "l5-033: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-034", "level": "l5", "file": "tasks/l5/l5-034/parser_combinator.js", "jules_prompt": "l5-034: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-035", "level": "l5", "file": "tasks/l5/l5-035/generic_programming.ts", "jules_prompt": "l5-035: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-036", "level": "l5", "file": "tasks/l5/l5-036/succinct_ds.py", "jules_prompt": "l5-036: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-037", "level": "l5", "file": "tasks/l5/l5-037/cps_transform.js", "jules_prompt": "l5-037: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-038", "level": "l5", "file": "tasks/l5/l5-038/type_classes.ts", "jules_prompt": "l5-038: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-039", "level": "l5", "file": "tasks/l5/l5-039/cache_oblivious.py", "jules_prompt": "l5-039: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-040", "level": "l5", "file": "tasks/l5/l5-040/io_monad.js", "jules_prompt": "l5-040: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-041", "level": "l5", "file": "tasks/l5/l5-041/deriving_generic.ts", "jules_prompt": "l5-041: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-042", "level": "l5", "file": "tasks/l5/l5-042/amortized_ds.py", "jules_prompt": "l5-042: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-043", "level": "l5", "file": "tasks/l5/l5-043/reactive_query.js", "jules_prompt": "l5-043: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-044", "level": "l5", "file": "tasks/l5/l5-044/staged_computation.ts", "jules_prompt": "l5-044: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-045", "level": "l5", "file": "tasks/l5/l5-045/gc_implementation.py", "jules_prompt": "l5-045: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-046", "level": "l5", "file": "tasks/l5/l5-046/partial_eval.js", "jules_prompt": "l5-046: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-047", "level": "l5", "file": "tasks/l5/l5-047/bidirectional_types.ts", "jules_prompt": "l5-047: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-048", "level": "l5", "file": "tasks/l5/l5-048/memory_allocator.py", "jules_prompt": "l5-048: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-049", "level": "l5", "file": "tasks/l5/l5-049/async_iterator.js", "jules_prompt": "l5-049: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-050", "level": "l5", "file": "tasks/l5/l5-050/row_types.ts", "jules_prompt": "l5-050: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-051", "level": "l5", "file": "tasks/l5/l5-051/simd_optimizer.py", "jules_prompt": "l5-051: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-052", "level": "l5", "file": "tasks/l5/l5-052/algebraic_effects.js", "jules_prompt": "l5-052: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-053", "level": "l5", "file": "tasks/l5/l5-053/liquid_types.ts", "jules_prompt": "l5-053: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-054", "level": "l5", "file": "tasks/l5/l5-054/copy_on_write.py", "jules_prompt": "l5-054: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-055", "level": "l5", "file": "tasks/l5/l5-055/delimited_continuations.js", "jules_prompt": "l5-055: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-056", "level": "l5", "file": "tasks/l5/l5-056/indexed_monad.ts", "jules_prompt": "l5-056: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-057", "level": "l5", "file": "tasks/l5/l5-057/epoch_gc.py", "jules_prompt": "l5-057: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-058", "level": "l5", "file": "tasks/l5/l5-058/arrow_notation.js", "jules_prompt": "l5-058: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-059", "level": "l5", "file": "tasks/l5/l5-059/linear_types.ts", "jules_prompt": "l5-059: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-060", "level": "l5", "file": "tasks/l5/l5-060/hazard_pointers.py", "jules_prompt": "l5-060: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-061", "level": "l5", "file": "tasks/l5/l5-061/comonad.js", "jules_prompt": "l5-061: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-062", "level": "l5", "file": "tasks/l5/l5-062/graded_modal.ts", "jules_prompt": "l5-062: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-063", "level": "l5", "file": "tasks/l5/l5-063/rcu_mechanism.py", "jules_prompt": "l5-063: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-064", "level": "l5", "file": "tasks/l5/l5-064/applicative_functor.js", "jules_prompt": "l5-064: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-065", "level": "l5", "file": "tasks/l5/l5-065/cubical_types.ts", "jules_prompt": "l5-065: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-066", "level": "l5", "file": "tasks/l5/l5-066/transactional_queue.py", "jules_prompt": "l5-066: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-067", "level": "l5", "file": "tasks/l5/l5-067/profunctor.js", "jules_prompt": "l5-067: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-068", "level": "l5", "file": "tasks/l5/l5-068/universe_polymorphism.ts", "jules_prompt": "l5-068: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-069", "level": "l5", "file": "tasks/l5/l5-069/work_stealing.py", "jules_prompt": "l5-069: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-070", "level": "l5", "file": "tasks/l5/l5-070/church_encoding.js", "jules_prompt": "l5-070: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-071", "level": "l5", "file": "tasks/l5/l5-071/type_directed_search.ts", "jules_prompt": "l5-071: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-072", "level": "l5", "file": "tasks/l5/l5-072/software_transactional.py", "jules_prompt": "l5-072: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-073", "level": "l5", "file": "tasks/l5/l5-073/y_combinator_advanced.js", "jules_prompt": "l5-073: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-074", "level": "l5", "file": "tasks/l5/l5-074/implicit_params.ts", "jules_prompt": "l5-074: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-075", "level": "l5", "file": "tasks/l5/l5-075/multiversion_cc.py", "jules_prompt": "l5-075: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-076", "level": "l5", "file": "tasks/l5/l5-076/zipper_ds.js", "jules_prompt": "l5-076: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-077", "level": "l5", "file": "tasks/l5/l5-077/constraint_solving.ts", "jules_prompt": "l5-077: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-078", "level": "l5", "file": "tasks/l5/l5-078/timestamp_ordering.py", "jules_prompt": "l5-078: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-079", "level": "l5", "file": "tasks/l5/l5-079/category_theory.js", "jules_prompt": "l5-079: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-080", "level": "l5", "file": "tasks/l5/l5-080/bidirectional_tc.ts", "jules_prompt": "l5-080: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-081", "level": "l5", "file": "tasks/l5/l5-081/optimistic_locking.py", "jules_prompt": "l5-081: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-082", "level": "l5", "file": "tasks/l5/l5-082/kleisli_composition.js", "jules_prompt": "l5-082: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-083", "level": "l5", "file": "tasks/l5/l5-083/abstract_interpretation.ts", "jules_prompt": "l5-083: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-084", "level": "l5", "file": "tasks/l5/l5-084/vector_clock.py", "jules_prompt": "l5-084: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-085", "level": "l5", "file": "tasks/l5/l5-085/natural_transformation.js", "jules_prompt": "l5-085: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-086", "level": "l5", "file": "tasks/l5/l5-086/intersection_types_adv.ts", "jules_prompt": "l5-086: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-087", "level": "l5", "file": "tasks/l5/l5-087/byzantine_fault.py", "jules_prompt": "l5-087: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-088", "level": "l5", "file": "tasks/l5/l5-088/adjunction.js", "jules_prompt": "l5-088: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-089", "level": "l5", "file": "tasks/l5/l5-089/singleton_types.ts", "jules_prompt": "l5-089: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-090", "level": "l5", "file": "tasks/l5/l5-090/paxos_simplified.py", "jules_prompt": "l5-090: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-091", "level": "l5", "file": "tasks/l5/l5-091/coend_calculus.js", "jules_prompt": "l5-091: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-092", "level": "l5", "file": "tasks/l5/l5-092/type_indexed_ds.ts", "jules_prompt": "l5-092: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-093", "level": "l5", "file": "tasks/l5/l5-093/epaxos.py", "jules_prompt": "l5-093: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-094", "level": "l5", "file": "tasks/l5/l5-094/limits_colimits.js", "jules_prompt": "l5-094: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-095", "level": "l5", "file": "tasks/l5/l5-095/bloom_filter.py", "jules_prompt": "l5-095: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-096", "level": "l5", "file": "tasks/l5/l5-096/lsm_tree.js", "jules_prompt": "l5-096: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-097", "level": "l5", "file": "tasks/l5/l5-097/type_inference.ts", "jules_prompt": "l5-097: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-098", "level": "l5", "file": "tasks/l5/l5-098/jit_compiler.py", "jules_prompt": "l5-098: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-099", "level": "l5", "file": "tasks/l5/l5-099/actor_model.js", "jules_prompt": "l5-099: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
+{"id": "l5-100", "level": "l5", "file": "tasks/l5/l5-100/dependent_types.ts", "jules_prompt": "l5-100: 超上級タスク — このファイルに高度なアルゴリズム・型システム・並行処理の実装を完成させよ。詳細はコード内のTODOコメントを参照。難易度5（エキスパート）。"}
